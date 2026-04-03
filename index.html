@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Good Wishes 💐</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      font-family: Arial;
+      background: linear-gradient(to right, #ff9a9e, #fecfef);
+      color: #333;
+    }
+
+    h1 {
+      margin-top: 40px;
+      color: #d63384;
+    }
+
+    /* Rose Bouquet */
+    .rose {
+      font-size: 80px;
+      margin-top: 30px;
+      animation: float 2s infinite alternate;
+    }
+
+    @keyframes float {
+      from { transform: translateY(0); }
+      to { transform: translateY(-15px); }
+    }
+
+    /* Envelope */
+    .envelope {
+      font-size: 60px;
+      margin-top: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .envelope:hover {
+      transform: scale(1.2);
+    }
+
+    /* Letter Box */
+    .letter {
+      width: 340px;
+      background: white;
+      margin: 30px auto;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+      transform: scale(0);
+      transition: 0.5s ease;
+    }
+
+    .letter.open {
+      transform: scale(1);
+    }
+
+    .letter h3 {
+      color: #d63384;
+    }
+
+    .letter p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>💐 Good Wishes 💐</h1>
+
+<div class="rose">💐</div>
+
+<div class="envelope" onclick="openLetter()">✉️</div>
+
+<div id="letterBox" class="letter">
+  <h3>Hello Bua Ji 😊</h3>
+  <p>
+    I hope aap ache hoge aur ghar mein sab ache honge 💖<br><br>
+    Aap bahut sundar ho, bahut pyari ho,<br>
+    aap bahut achi bua ho 💕<br><br>
+    Aap hamesha khush raho aur healthy raho 🙏<br><br>
+    Take care 😊
+  </p>
+</div>
+
+<script>
+function openLetter() {
+  document.getElementById("letterBox").classList.add("open");
+}
+</script>
+
+</body>
+</html>
